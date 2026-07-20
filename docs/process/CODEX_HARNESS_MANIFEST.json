@@ -11,6 +11,41 @@
   "upgradePath": "direct_v127_to_v128_complex_target_active_path",
   "activeSelfTestSuite": "v130",
   "activeSelfTestStatusKey": "v130SelfTestStatus",
+  "candidateVersion": "1.3.2",
+  "candidateLifecycleState": "provisional_local_install",
+  "installationState": "provisional_local_candidate",
+  "sourceCandidateSha": "891ff534901ffc3cae40be0a5ca9d09b88f87097",
+  "installedSourceCandidateSha": "891ff534901ffc3cae40be0a5ca9d09b88f87097",
+  "sourceReleaseAccepted": false,
+  "requiresRevalidationAfterSourceMerge": true,
+  "activationAllowed": false,
+  "targetRolloutState": "local_preparation",
+  "remoteValidationState": "not_observed",
+  "mergeAllowed": false,
+  "automaticTargetMutation": false,
+  "PerformanceTrack": "deferred",
+  "superiorityClaimState": "not_proven",
+  "v132TargetCandidate": {
+    "repositoryFullName": "konpo4649/live2d",
+    "profileClass": "metadata_gate_target",
+    "sourceCandidateSha": "891ff534901ffc3cae40be0a5ca9d09b88f87097",
+    "sourceReleaseAccepted": false,
+    "lifecycleState": "provisional_local_install",
+    "activationAllowed": false,
+    "targetRolloutState": "local_preparation",
+    "remoteValidationState": "not_observed",
+    "mergeAllowed": false,
+    "authorityCreated": false,
+    "automaticTargetMutation": false,
+    "observedProductMutationCount": 0,
+    "rollbackChain": {
+      "v131": "immediate_rollback",
+      "v130": "secondary_rollback",
+      "v129": "emergency_legacy_rollback",
+      "v128": "blocking_compatibility",
+      "v127": "readable_compatibility"
+    }
+  },
   "legacySelfTests": {
     "v122": "blocking_compatibility",
     "v121": "blocking_compatibility",
@@ -50,14 +85,14 @@
     "finalDecisionPointerStatus"
   ],
   "repoSpecificRegistrations": [
-    "iris-live2d-rendererReviewEvidenceClassifierStatus",
-    "iris-live2d-rendererEvidenceClassRegistryStatus",
-    "iris-live2d-rendererDependencyRootResolverStatus",
-    "iris-live2d-rendererTerminalNoActionGateStatus",
-    "iris-live2d-rendererPrInventoryHardStopStatus",
-    "iris-live2d-rendererMainReflectionDryRunStatus",
-    "iris-live2d-rendererNoDeltaNoPrStatus",
-    "iris-live2d-rendererBodyOnlyGovernanceLaneStatus",
+    "live2dReviewEvidenceClassifierStatus",
+    "live2dEvidenceClassRegistryStatus",
+    "live2dDependencyRootResolverStatus",
+    "live2dTerminalNoActionGateStatus",
+    "live2dPrInventoryHardStopStatus",
+    "live2dMainReflectionDryRunStatus",
+    "live2dNoDeltaNoPrStatus",
+    "live2dBodyOnlyGovernanceLaneStatus",
     "live2dTargetHarnessIsolationStatus",
     "live2dParentWorktreeInvariantStatus",
     "live2dIsolatedWorktreeExecutionStatus",
@@ -127,7 +162,7 @@
     ]
   },
   "sourceProfileStubsV109": {
-    "iris-live2d-renderer": {
+    "live2d": {
       "criticalInvariants": [
         "decision_ledger_required",
         "pr_inventory_reduction_required",
@@ -214,7 +249,7 @@
         "keep_priority1_blocked_until_fresh_evidence"
       ]
     },
-    "iris-live2d-renderer": {
+    "live2d": {
       "criticalInvariants": [
         "safe_ci_failure_artifact_required",
         "crypto_no_custody",
@@ -564,8 +599,8 @@
     "activeSelfTestSuite": "v127",
     "compatibility": "readable"
   },
-  "targetRepoProfile": "FUNKY",
-  "targetRepository": "hiro4649/iris-live2d-renderer",
+  "targetRepoProfile": "IRIS Live2D Renderer",
+  "targetRepository": "konpo4649/live2d",
   "prBodyMachineEvidence": false,
   "deterministicDecisionProjectionAndTokenMinimalLoopClosure": {
     "version": "1.2.8",
